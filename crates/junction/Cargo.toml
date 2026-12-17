@@ -1,0 +1,20 @@
+[package]
+name = "junction"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "The Junction typeface as embedded font constants - a humanist sans-serif by Caroline Hadilaksono (The League of Moveable Type), SIL Open Font License."
+
+[features]
+default = []
+light = []
+regular = []
+bold = []
+all = ["light", "regular", "bold"]
+
+[dependencies]
+smearor-commons-font.workspace = true
